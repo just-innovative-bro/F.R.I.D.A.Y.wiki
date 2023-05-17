@@ -12,4 +12,4 @@ The content in this wiki is licensed under the [MIT license](https://github.com/
 
 ## Contact
 
-If you have any questions, suggestions, or feedback regarding this wiki, please [open an issue](link-to-issue-tracker) in the repository or reach out to us through [contact information].
+If you have any questions, suggestions, or feedback regarding this wiki, please [open an issue](https://github.com/just-innovative-bro/F.R.I.D.A.Y/issues) in the repository or reach out to us through [contact information](https://zameel-byte.github.io/).
