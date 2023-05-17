@@ -1,4 +1,4 @@
-#[Friday.py](https://github.com/just-innovative-bro/F.R.I.D.A.Y/blob/main/Friday.py)
+# [Friday.py](https://github.com/just-innovative-bro/F.R.I.D.A.Y/blob/main/Friday.py)
 
 
 Importing Libraries: The program starts by importing various libraries required for different functionalities such as speech recognition, text-to-speech, web scraping, email sending, image processing, etc.
