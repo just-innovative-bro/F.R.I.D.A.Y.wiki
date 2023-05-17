@@ -1,7 +1,7 @@
 # Welcome to the F.R.I.D.A.Y wiki!
 
 ## Introduction:
-In this blog post, we'll explore a Python program that allows you to create your very own virtual assistant, similar to Siri or Alexa. Don't worry if you're just starting out with programming – this program is designed for beginners and will provide an exciting introduction to the world of coding. Let's dive in and understand how this program works!
+In this `Wiki`, we'll explore a Python program that allows you to create your very own virtual assistant, similar to Siri or Alexa. Don't worry if you're just starting out with programming – this program is designed for beginners and will provide an exciting introduction to the world of coding. Let's dive in and understand how this program works!
 
 ## Getting Started:
 To begin, you'll need to set up a Python development environment on your computer. Once that's done, you can create a new Python file and start coding. Copy and paste the provided code into your file and save it with a .py extension.
